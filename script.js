@@ -3,30 +3,6 @@
 
   const CONFLICT_URL = "https://cdncl.goinvest.ru/files/docs/64-uvedomlenie_o_konflikte_interesov.pdf";
   const products = {
-    sandbox: {
-      name: "Sandbox",
-      price: 1024,
-      rubleText: [
-        "Прошу купить акции класса N (Shares of Class N) AGS GV Pre-Ipo XIII (ISIN KZQ000001718)",
-        "Место заключения сделки – внебиржевой рынок",
-        "Количество акций – максимально доступное (без дробных частей), исходя из Суммы сделки",
-        "Цена одной акции – текущая",
-        "Сумма сделки – {amount} рублей",
-        "Срок действия поручения по {expiry}",
-        "Прошу считать поручение исполненным при покупке ценных бумаг на объем не менее чем на 90% от указанной в поручении Суммы сделки",
-        `С информацией о конфликте интересов ознакомлен (${CONFLICT_URL})`,
-      ],
-      dollarText: [
-        "Прошу купить акции класса N (Shares of Class N) AGS GV Pre-Ipo XIII (ISIN KZQ000001718)",
-        "Место заключения сделки – внебиржевой рынок",
-        "Количество ценных бумаг – {quantity}",
-        "Цена одной ценной бумаги – 1024",
-        "Валюта платежа – USD",
-        "Место хранения при покупке – по усмотрению Брокера, кроме российских расчетных депозитариев",
-        "Срок действия поручения – по {expiry}",
-        `С информацией о конфликте интересов ознакомлен (${CONFLICT_URL})`,
-      ],
-    },
     whatnot: {
       name: "Whatnot",
       price: 1000,
@@ -137,7 +113,7 @@
   const customRateInput = document.querySelector("#custom-rate");
   const toast = document.querySelector("#toast");
 
-  let selectedProduct = "sandbox";
+  let selectedProduct = "whatnot";
   let selectedCurrency = "RUB";
   let selectedCommission = { rate: 0, name: "0%" };
 
