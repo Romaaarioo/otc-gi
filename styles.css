@@ -132,7 +132,7 @@ h1 { font: 700 clamp(28px, 3vw, 38px)/1.2 "Segoe UI", Arial, sans-serif; letter-
 }
 .draft-footnote { margin: 9px 3px; color: #91a8c2; font-size: 11px; }
 .section-switch {
-  width: max-content; max-width: 100%; margin: 34px auto 0; padding: 5px;
+  width: max-content; max-width: 100%; margin: 0 auto 28px; padding: 5px;
   display: flex; gap: 5px; border: 1px solid var(--line); border-radius: 14px;
   background: rgba(7, 17, 33, .78);
 }
@@ -142,7 +142,6 @@ h1 { font: 700 clamp(28px, 3vw, 38px)/1.2 "Segoe UI", Arial, sans-serif; letter-
 }
 .section-tab:hover { background: #0a1a2e; color: #fff; }
 .section-tab.active { background: #0785ff; color: #fff; }
-.section-switch + footer { margin-top: 18px; }
 footer { margin-top: 30px; color: #8296ae; text-align: center; font-size: 11px; }
 .client-workspace {
   grid-template-columns: minmax(160px, .95fr) minmax(140px, .8fr) minmax(140px, .8fr) minmax(190px, 1fr) minmax(380px, 2.9fr);
@@ -218,7 +217,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid #36a0ff; outline-
   .calculator-section { margin-top: 32px; padding-top: 24px; }
   .calculator-title { font-size: 20px; }
   .calculator-grid { grid-template-columns: 1fr; }
-  .section-switch { margin-top: 28px; }
+  .section-switch { margin-bottom: 22px; }
 }
 @media (max-width: 430px) {
   .page { width: calc(100% - 24px); }
