@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050c1a" />
+    <meta name="description" content="Раздел Клиент-Клиент и калькулятор комиссии." />
+    <title>Клиент-Клиент</title>
+    <link rel="stylesheet" href="./styles.css?v=4" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> GO INVEST · РАЗДЕЛ</div>
+        <h1>Клиент-Клиент</h1>
+        <p>Макет раздела для сделок между клиентами и калькулятор комиссии</p>
+      </header>
+
+      <section class="workspace client-workspace" aria-label="Макет раздела Клиент-Клиент">
+        <div class="field field-product">
+          <h2>Продукт</h2>
+          <div class="client-placeholder"><span>Нет данных</span><strong>—</strong></div>
+        </div>
+        <div class="field">
+          <h2>Количество</h2>
+          <div class="client-placeholder"><span>Нет данных</span><strong>—</strong></div>
+        </div>
+        <div class="field">
+          <h2>Цена</h2>
+          <div class="client-placeholder"><span>Нет данных</span><strong>—</strong></div>
+        </div>
+        <div class="field">
+          <h2>Комиссия</h2>
+          <div class="client-placeholder"><span>Нет данных</span><strong>—</strong></div>
+        </div>
+        <div class="field field-draft">
+          <div class="draft-heading">
+            <h2>Драфт</h2>
+          </div>
+          <div class="draft-card client-draft-empty">Здесь появится текст драфта</div>
+        </div>
+      </section>
+
+      <section class="calculator-section" aria-labelledby="calculator-title">
+        <h2 class="calculator-title" id="calculator-title">Калькулятор комиссии</h2>
+        <div class="calculator-grid">
+          <div class="calc-column">
+            <label class="calc-label" for="calc-amount">Сумма сделки</label>
+            <label class="input-card calculator-input">
+              <input id="calc-amount" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 100 000" />
+            </label>
+          </div>
+          <div class="calc-column">
+            <label class="calc-label" for="calc-rate">% Комиссии</label>
+            <label class="input-card calculator-input">
+              <input id="calc-rate" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 1,5" />
+            </label>
+          </div>
+          <div class="calc-column">
+            <div class="calc-column-head">
+              <h3>Комиссия по сделке</h3>
+              <button class="copy-button calc-copy" id="calc-copy" type="button" disabled>
+                <span aria-hidden="true">▢</span> Копировать
+              </button>
+            </div>
+            <div class="calc-result-value" id="calc-result" aria-live="polite">—</div>
+          </div>
+        </div>
+        <p class="calculator-hint" id="calc-hint">Введите сумму и процент — расчёт выполнится автоматически</p>
+      </section>
+
+      <nav class="section-switch" aria-label="Разделы">
+        <a class="section-tab" href="./index.html">ОТС</a>
+        <a class="section-tab active" href="./client-client.html" aria-current="page">Клиент-Клиент</a>
+      </nav>
+      <footer>Внутренний инструмент · Проверьте условия поручения перед использованием</footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./client-client.js?v=1"></script>
+  </body>
+</html>

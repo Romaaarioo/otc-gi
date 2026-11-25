@@ -131,7 +131,59 @@ h1 { font: 700 clamp(28px, 3vw, 38px)/1.2 "Segoe UI", Arial, sans-serif; letter-
   white-space: pre-wrap; overflow-wrap: anywhere;
 }
 .draft-footnote { margin: 9px 3px; color: #91a8c2; font-size: 11px; }
+.section-switch {
+  width: max-content; max-width: 100%; margin: 34px auto 0; padding: 5px;
+  display: flex; gap: 5px; border: 1px solid var(--line); border-radius: 14px;
+  background: rgba(7, 17, 33, .78);
+}
+.section-tab {
+  padding: 9px 17px; border-radius: 10px; color: #a5bad3; text-decoration: none;
+  font-size: 13px; font-weight: 700; white-space: nowrap; transition: .16s;
+}
+.section-tab:hover { background: #0a1a2e; color: #fff; }
+.section-tab.active { background: #0785ff; color: #fff; }
+.section-switch + footer { margin-top: 18px; }
 footer { margin-top: 30px; color: #8296ae; text-align: center; font-size: 11px; }
+.client-workspace {
+  grid-template-columns: minmax(160px, .95fr) minmax(140px, .8fr) minmax(140px, .8fr) minmax(190px, 1fr) minmax(380px, 2.9fr);
+}
+.client-placeholder {
+  min-height: 92px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+  border: 1px solid var(--line); border-radius: 13px; background: rgba(4, 12, 25, .56);
+}
+.client-placeholder span { color: #a9bfd9; font-size: 10px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.client-placeholder strong { color: #68809b; font-size: 20px; font-weight: 500; }
+.draft-card.client-draft-empty { min-height: 190px; display: grid; place-items: center; color: #6f859f; font-size: 13px; }
+.calculator-section { margin-top: 44px; padding-top: 30px; border-top: 1px solid var(--line); }
+.calculator-title { margin-bottom: 20px; text-align: center; font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+.calculator-grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(280px, 1.25fr);
+  gap: 16px; align-items: end;
+}
+.calc-column { min-width: 0; }
+.calc-label, .calc-column-head {
+  min-height: 32px; margin: 0 0 10px; display: flex; align-items: center;
+  color: #a9bfd9; font-size: 13px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+}
+.calc-label { margin-left: 3px; }
+.calc-column-head { justify-content: space-between; gap: 10px; }
+.calc-column-head h3 { margin: 0 0 0 3px; color: inherit; font: inherit; letter-spacing: inherit; text-transform: inherit; }
+.calc-copy { margin: 0; padding: 6px 11px; }
+.calculator-input { min-height: 62px; align-content: center; padding: 12px 15px; }
+.calculator-input input {
+  width: 100%; min-width: 0; border: 0; outline: 0; background: transparent;
+  color: #f5f8ff; font-size: 18px; font-weight: 700;
+}
+.calculator-input input::placeholder { color: #526982; font-size: 14px; font-weight: 400; }
+.calculator-input.is-invalid { border-color: #a84d5b; }
+.calc-result-value {
+  min-height: 62px; padding: 12px 16px; display: flex; align-items: center;
+  border: 1px solid var(--line); border-radius: 13px; background: rgba(4, 12, 25, .64);
+  color: #7188a3; font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums;
+}
+.calc-result-value.has-value { border-color: #28689e; background: #061a31; color: #fff; }
+.calculator-hint { min-height: 18px; margin: 10px 4px 0; color: var(--muted); text-align: center; font-size: 12px; }
+.calculator-hint.is-error { color: #e08b98; }
 .toast {
   position: fixed; left: 50%; bottom: 24px; z-index: 5; padding: 11px 16px;
   border: 1px solid #254261; border-radius: 12px; background: #0b1b30; color: white;
@@ -161,6 +213,12 @@ button:focus-visible, input:focus-visible { outline: 2px solid #36a0ff; outline-
   .commission-choice:first-child { min-height: 58px; }
   .draft-card { min-height: 210px; padding: 15px; }
   .draft-card pre { font-size: 13px; }
+  .client-placeholder { min-height: 76px; }
+  .draft-card.client-draft-empty { min-height: 170px; }
+  .calculator-section { margin-top: 32px; padding-top: 24px; }
+  .calculator-title { font-size: 20px; }
+  .calculator-grid { grid-template-columns: 1fr; }
+  .section-switch { margin-top: 28px; }
 }
 @media (max-width: 430px) {
   .page { width: calc(100% - 24px); }
@@ -173,4 +231,6 @@ button:focus-visible, input:focus-visible { outline: 2px solid #36a0ff; outline-
   .choice { padding: 9px; font-size: 13px; }
   .conversion-choice small { font-size: 10px; }
   .field h2, .draft-heading h2 { font-size: 12px; }
+  .section-tab { padding: 9px 13px; font-size: 12px; }
+  .calculator-title { font-size: 19px; }
 }
