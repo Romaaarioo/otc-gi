@@ -203,9 +203,10 @@
     const expiryString = formatDate(expiry);
     let lines;
     if (selectedProduct === "conversion") {
+      const conversionAmount = formatDraftAmount(inputAmount).replace(".", ",");
       lines = [
         "Прошу продать USD",
-        `Сумма ${inputAmount}`,
+        `Сумма ${conversionAmount}`,
         "Валюта платежа – RUB",
         "Место заключения – внебиржевой рынок",
         "Цена за единицу – текущая",
