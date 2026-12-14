@@ -153,6 +153,10 @@ footer { margin-top: 30px; color: #8296ae; text-align: center; font-size: 11px; 
 .client-placeholder span { color: #a9bfd9; font-size: 10px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
 .client-placeholder strong { color: #68809b; font-size: 20px; font-weight: 500; }
 .draft-card.client-draft-empty { min-height: 190px; display: grid; place-items: center; color: #6f859f; font-size: 13px; }
+.tariff-workspace {
+  grid-template-columns: minmax(210px, 1fr) minmax(210px, 1fr) minmax(420px, 2fr);
+}
+.tariff-draft { min-height: 258px; }
 .calculator-section { margin-top: 44px; padding-top: 30px; border-top: 1px solid var(--line); }
 .calculator-title { margin-bottom: 20px; text-align: center; font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
 .calculator-grid {
@@ -193,6 +197,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid #36a0ff; outline-
 
 @media (max-width: 1180px) {
   .workspace { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tariff-workspace { grid-template-columns: minmax(170px, 1fr) minmax(170px, 1fr) minmax(300px, 1.7fr); }
+  .tariff-workspace .field-draft { grid-column: auto; }
   .field-draft { grid-column: 1 / -1; }
   .draft-card { min-height: 200px; }
   .field-commission { grid-column: span 1; }
@@ -202,6 +208,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid #36a0ff; outline-
   .page-header { margin-bottom: 25px; }
   .page-header p { font-size: 13px; }
   .workspace { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  .tariff-workspace { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tariff-workspace .field-draft { grid-column: 1 / -1; }
   .field-product { grid-column: 1; }
   .field-amount { grid-column: 2; }
   .field-currency { grid-column: 1; }
@@ -214,6 +222,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid #36a0ff; outline-
   .draft-card pre { font-size: 13px; }
   .client-placeholder { min-height: 76px; }
   .draft-card.client-draft-empty { min-height: 170px; }
+  .tariff-draft { min-height: 190px; }
   .calculator-section { margin-top: 32px; padding-top: 24px; }
   .calculator-title { font-size: 20px; }
   .calculator-grid { grid-template-columns: 1fr; }
@@ -221,6 +230,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid #36a0ff; outline-
 }
 @media (max-width: 430px) {
   .page { width: calc(100% - 24px); }
+  .tariff-workspace { grid-template-columns: minmax(0, 1fr); }
   .date-panel { gap: 9px; padding: 10px; }
   .date-icon { flex-basis: 30px; height: 30px; }
   #order-date { width: 115px; font-size: 12px; }
